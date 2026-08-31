@@ -1,0 +1,8 @@
+{
+  "fund_id": "small_cap",
+  "fund_name": "HDFC Small Cap Fund Direct Growth",
+  "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+  "fetched_at": "2026-08-30",
+  "raw_html_path": "data/raw/html/small_cap.html",
+  "page_text_path": "data/raw/text/small_cap.txt"
+}

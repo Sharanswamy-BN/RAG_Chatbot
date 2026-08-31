@@ -1,0 +1,12 @@
+{
+  "collection": "groww_hdfc_faq",
+  "persist_path": "data/vector_db",
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "count": 2133,
+  "metadata_keys": [
+    "fund_id",
+    "fund_name",
+    "source_url",
+    "fetched_at"
+  ]
+}

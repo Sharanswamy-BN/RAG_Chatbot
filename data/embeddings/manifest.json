@@ -1,0 +1,33 @@
+{
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "chunk_count": 2133,
+  "vectors_path": "data/embeddings/vectors.npz",
+  "funds": [
+    {
+      "fund_id": "large_cap",
+      "embedding_count": 367,
+      "embeddings_path": "data/embeddings/large_cap.jsonl"
+    },
+    {
+      "fund_id": "flexi_cap",
+      "embedding_count": 388,
+      "embeddings_path": "data/embeddings/flexi_cap.jsonl"
+    },
+    {
+      "fund_id": "elss",
+      "embedding_count": 383,
+      "embeddings_path": "data/embeddings/elss.jsonl"
+    },
+    {
+      "fund_id": "small_cap",
+      "embedding_count": 392,
+      "embeddings_path": "data/embeddings/small_cap.jsonl"
+    },
+    {
+      "fund_id": "hybrid",
+      "embedding_count": 603,
+      "embeddings_path": "data/embeddings/hybrid.jsonl"
+    }
+  ]
+}

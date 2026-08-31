@@ -1,0 +1,8 @@
+{
+  "fund_id": "large_cap",
+  "fund_name": "HDFC Large Cap Fund Direct Growth",
+  "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "fetched_at": "2026-08-30",
+  "raw_html_path": "data/raw/html/large_cap.html",
+  "page_text_path": "data/raw/text/large_cap.txt"
+}

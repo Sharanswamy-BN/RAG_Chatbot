@@ -1,0 +1,30 @@
+{
+  "fetched_at": "2026-08-30",
+  "funds": [
+    {
+      "fund_id": "large_cap",
+      "fund_name": "HDFC Large Cap Fund Direct Growth",
+      "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+    },
+    {
+      "fund_id": "flexi_cap",
+      "fund_name": "HDFC Flexi Cap Fund Direct Growth",
+      "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth"
+    },
+    {
+      "fund_id": "elss",
+      "fund_name": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth"
+    },
+    {
+      "fund_id": "small_cap",
+      "fund_name": "HDFC Small Cap Fund Direct Growth",
+      "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+    },
+    {
+      "fund_id": "hybrid",
+      "fund_name": "HDFC Balanced Advantage Fund Direct Growth",
+      "source_url": "https://groww.in/mutual-funds/hdfc-balanced-advantage-fund-direct-growth"
+    }
+  ]
+}
